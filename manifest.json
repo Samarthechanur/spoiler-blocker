@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Spoiler Blocker",
+  "version": "1.0",
+  "description": "Blocks spoilers on streaming websites.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
